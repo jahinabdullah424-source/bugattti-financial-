@@ -1,0 +1,99 @@
+import image1 from "./image-1.png";
+import image2 from "./image-2.png";
+import image from "./image.png";
+import textOnAPath from "./text-on-a-path.png";
+
+export const Desktop = (): JSX.Element => {
+  const auditItems = [
+    { id: 1, text: "1. Core Financial Vulnerabilities", left: "27px" },
+    { id: 2, text: "2. Operational Risk Assessment", left: "151px" },
+    { id: 3, text: "3. Strategic Risk-Mitigation Framework", left: "288px" },
+    { id: 4, text: "4. Final Audit Verdict", left: "426px" },
+  ];
+
+  const buttonPositions = [
+    {
+      id: 1,
+      top: "269px",
+      left: "71px",
+      marginTop: "7px",
+      marginLeft: "-59px",
+    },
+    { id: 2, top: "276px", left: "143px", marginTop: "0", marginLeft: "0" },
+    { id: 3, top: "276px", left: "281px", marginTop: "0", marginLeft: "0" },
+    { id: 4, top: "275px", left: "408px", marginTop: "0", marginLeft: "0" },
+  ];
+
+  return (
+    <main className="bg-[#253045] overflow-hidden w-full min-w-[542px] min-h-[342px] relative">
+      <img
+        className="absolute top-[-67px] left-[137px] w-[142px] h-[297px] object-cover"
+        alt="Decorative background element"
+        src={image}
+      />
+
+      <h1 className="absolute top-[19px] left-[calc(50.00%_-_201px)] w-[507px] [font-family:'Post_No_Bills_Jaffna_ExtraBold-Regular',Helvetica] font-normal text-[#bfc0d1] text-9xl tracking-[0] leading-[normal] whitespace-nowrap">
+        BUGATTI
+      </h1>
+
+      <img
+        className="absolute top-[calc(50.00%_-_214px)] left-[calc(50.00%_-_148px)] w-[154px] h-[322px] object-cover"
+        alt="Decorative text path element"
+        src={textOnAPath}
+      />
+
+      {buttonPositions.map((button, index) => (
+        <div
+          key={button.id}
+          className="absolute w-[94px] h-[47px] flex"
+          style={{ top: button.top, left: button.left }}
+        >
+          <button
+            className="w-[118px] h-14 bg-[#d9d9d933] rounded-[60px] backdrop-blur-[12.5px] backdrop-brightness-[100.0%] backdrop-saturate-[105.0%] [-webkit-backdrop-filter:blur(12.5px)_brightness(100.0%)_saturate(105.0%)] shadow-[inset_0_1px_0_rgba(255,255,255,0.40),inset_1px_0_0_rgba(255,255,255,0.32),inset_0_-1px_8px_rgba(0,0,0,0.20),inset_-1px_0_8px_rgba(0,0,0,0.16)]"
+            style={{
+              marginTop: button.marginTop,
+              marginLeft: button.marginLeft,
+            }}
+            aria-label={`Navigate to ${auditItems[index].text}`}
+          />
+        </div>
+      ))}
+
+      <p className="absolute top-[282px] left-[27px] w-[154px] [font-family:'Post_No_Bills_Jaffna_ExtraBold-Regular',Helvetica] font-normal text-white text-[15px] tracking-[0] leading-[normal]">
+        1. Core Financial Vulnerabilities
+      </p>
+
+      <h2 className="absolute top-[31px] left-[375px] [font-family:'Post_No_Bills_Jaffna_ExtraBold-Regular',Helvetica] font-normal text-[#00c6e6] text-2xl tracking-[0] leading-[normal]">
+        FINANCIAL
+      </h2>
+
+      <h2 className="absolute top-[150px] left-[71px] [font-family:'Post_No_Bills_Jaffna_ExtraBold-Regular',Helvetica] font-normal text-[#00c6e6] text-2xl tracking-[0] leading-[normal]">
+        AUDIT
+      </h2>
+
+      <p className="absolute top-[285px] left-[151px] w-[120px] [font-family:'Post_No_Bills_Jaffna_ExtraBold-Regular',Helvetica] font-normal text-neutral-100 text-sm tracking-[0] leading-[normal]">
+        2. Operational Risk Assessment
+      </p>
+
+      <p className="absolute top-[285px] left-72 w-[125px] [font-family:'Post_No_Bills_Jaffna_ExtraBold-Regular',Helvetica] font-normal text-white text-xs tracking-[0] leading-[normal] whitespace-nowrap">
+        3. Strategic Risk-Mitigation Framework
+      </p>
+
+      <p className="absolute top-[284px] left-[426px] w-[100px] [font-family:'Post_No_Bills_Jaffna_ExtraBold-Regular',Helvetica] font-normal text-white text-[15px] tracking-[0] leading-[normal]">
+        4. Final Audit Verdict
+      </p>
+
+      <img
+        className="w-[542px] h-[342px] aspect-[0.48] absolute top-0 left-0 object-cover"
+        alt="Background overlay image"
+        src={image1}
+      />
+
+      <img
+        className="w-[121px] h-[101px] aspect-[1] absolute top-0 left-0 object-cover"
+        alt="Logo or branding element"
+        src={image2}
+      />
+    </main>
+  );
+};
